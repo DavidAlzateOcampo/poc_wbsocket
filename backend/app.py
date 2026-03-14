@@ -3,7 +3,6 @@ import asyncio
 from flask import Flask, request
 from flask_socketio import SocketIO
 from dotenv import load_dotenv
-
 from agents import RouterAgent
 
 # Load environment variables
